@@ -6,7 +6,7 @@ subtitle:
 
 profile:
   align: left
-  image: joao_JMP.png
+  image: joao_JMP.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <div style="text-align: center; margin-top: -10px;"><p style="display: block; font-size: 0.8em; color: #888; margin: 0;">Photo by Vanessa Coleman</p></div>
